@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EDASVIC Storage Verification</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="page">
+    <div class="topbar">
+      <div class="brand">EDASVIC</div>
+      <div class="tag">Storage Verification</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="chip">Decentralized Integrity</div>
+          <h1>Integrity-First Storage</h1>
+          <p class="subtitle">Upload files, verify chunk integrity, and track Merkle roots with clarity.</p>
+        </div>
+      </div>
+
+      <div class="hero">
+        <div class="grid">
+          <div class="panel">
+            <h3>Data Owners</h3>
+            <p class="subtitle">Upload and manage files, view chunks, and monitor integrity status.</p>
+          </div>
+          <div class="panel">
+            <h3>Verifiers</h3>
+            <p class="subtitle">Audit stored files and validate Merkle-root correctness instantly.</p>
+          </div>
+        </div>
+        <div class="stat">
+          <h4>Workflow</h4>
+          <p>Chunk → Hash → Merkle Root → Verify</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn" href="/Register">Create Account</a>
+        <a class="btn secondary" href="/Login">Login</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

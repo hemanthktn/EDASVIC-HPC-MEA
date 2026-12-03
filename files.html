@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Files List</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="page">
+    <div class="topbar">
+      <div class="brand">EDASVIC</div>
+      <div class="tag">Files</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="chip">Repository</div>
+          <h2>Stored Files</h2>
+          <p class="subtitle">Review stored files, Merkle roots, and verification options.</p>
+        </div>
+        <div class="stat">
+          <h4>Actions</h4>
+          <p>View chunks or verify integrity.</p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+      <table class="table">
+        <tr>
+          <th>File ID</th>
+          <th>File Name</th>
+          <th>Owner</th>
+          <th>Total Chunks</th>
+          <th>Merkle Root</th>
+          <th>Actions</th>
+        </tr>
+        {% for f in files %}
+        <tr>
+          <td>{{ f.id }}</td>
+          <td>{{ f.name }}</td>
+          <td>{{ f.owner }}</td>
+          <td>{{ f.chunks }}</td>
+          <td class="mono">{{ f.root }}</td>
+          <td>
+            <a class="btn secondary" href="/chunks/{{ f.id }}">View Chunks</a>
+            <a class="btn ghost" href="/verify/{{ f.id }}">Verify</a>
+          </td>
+        </tr>
+        {% endfor %}
+      </table>
+      </div>
+
+      <a class="footer-link" href="{{ back_url }}">Back</a>
+    </div>
+  </div>
+</body>
+</html>

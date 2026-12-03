@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chunk Details</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="page">
+    <div class="topbar">
+      <div class="brand">EDASVIC</div>
+      <div class="tag">Chunk Details</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="chip">Upload Complete</div>
+          <h2>File Uploaded Successfully</h2>
+          <div class="meta">
+            <span><strong>File Name:</strong> {{ filename }}</span>
+            <span><strong>Owner:</strong> {{ owner }}</span>
+            <span><strong>Merkle Root:</strong> {{ merkle }}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+      <table class="table">
+        <tr>
+          <th>Chunk ID</th>
+          <th>CID</th>
+          <th>Hash</th>
+        </tr>
+        {% for c in chunks %}
+        <tr>
+          <td>{{ c.chunk }}</td>
+          <td class="mono">{{ c.cid }}</td>
+          <td class="mono">{{ c.hash }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+      </div>
+
+      <a class="footer-link" href="/OwnerDashboard">Back to Dashboard</a>
+    </div>
+  </div>
+</body>
+</html>

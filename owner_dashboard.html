@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Owner Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="page">
+    <div class="topbar">
+      <div class="brand">EDASVIC</div>
+      <div class="tag">Data Owner</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="chip">Owner Workspace</div>
+          <h2>Owner Dashboard</h2>
+          <p class="subtitle">Manage uploads, track chunks, and keep integrity intact.</p>
+        </div>
+        <div class="stat">
+          <h4>Tip</h4>
+          <p>Use consistent filenames for easier audits.</p>
+        </div>
+      </div>
+
+      <div class="grid" style="margin-top: 14px;">
+        <div class="panel">
+          <h3>Upload a File</h3>
+          <p class="subtitle">Split files into chunks and store on IPFS.</p>
+          <div class="actions">
+            <a class="btn" href="/upload">Upload</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>View Stored Files</h3>
+          <p class="subtitle">Inspect Merkle roots and chunk mappings.</p>
+          <div class="actions">
+            <a class="btn secondary" href="/ViewFiles">View Files</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions" style="margin-top: 18px;">
+        <a class="btn ghost" href="/Logout">Logout</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

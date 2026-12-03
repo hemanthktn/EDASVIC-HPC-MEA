@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verifier Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="page">
+    <div class="topbar">
+      <div class="brand">EDASVIC</div>
+      <div class="tag">Verifier</div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="chip">Verification Desk</div>
+          <h2>Verifier Dashboard</h2>
+          <p class="subtitle">Review file integrity and validate Merkle proofs.</p>
+        </div>
+        <div class="stat">
+          <h4>Focus</h4>
+          <p>Audit Merkle roots against stored chunks.</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top: 14px;">
+        <h3>View Files</h3>
+        <p class="subtitle">Inspect stored files and run verification checks.</p>
+        <div class="actions">
+          <a class="btn" href="/ViewFiles">View Files</a>
+        </div>
+      </div>
+
+      <div class="actions" style="margin-top: 18px;">
+        <a class="btn ghost" href="/Logout">Logout</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
